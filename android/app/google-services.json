@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342959494697",
+    "project_id": "starlight-62966",
+    "storage_bucket": "starlight-62966.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342959494697:android:27046a8e6dbe841841ee38",
+        "android_client_info": {
+          "package_name": "com.example.starlight"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpmoIQ71-m8X45m1q0hhswVTECsb1JX-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
